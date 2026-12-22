@@ -1,0 +1,35 @@
+# Production-Level AI-Powered Customer Support System
+# Python 3.11
+# Install with: uv pip install -r requirements.txt
+#
+# These are top-level package pins checked against PyPI on 2026-12-22.
+# For fully reproducible transitive dependencies, generate and commit uv.lock.
+
+# API and application
+fastapi==0.168.4
+uvicorn[standard]>=0.30,<1.0
+python-dotenv==1.2.4
+httpx>=0.27,<1.0
+
+# LangChain and agent orchestration
+langchain==1.7.1
+langchain-core==1.9.6
+langgraph==1.3.4
+langchain-aws==1.10.4
+
+# Vector database / RAG
+pinecone==11.1.0
+
+# Guardrails
+nemoguardrails==0.25.0
+
+# PostgreSQL and durable LangGraph checkpoints
+psycopg[binary,pool]==3.3.10
+langgraph-checkpoint-postgres==3.3.0
+
+# Observability (LangChain / LangGraph integration)
+glassflow-rius[langchain]==1.4.0
+
+# Testing
+pytest==9.2.0
+pytest-asyncio>=0.24,<2.0
